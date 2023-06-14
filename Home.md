@@ -1,4 +1,4 @@
-# HanNOON Wiki - Gachon Univ. Capstone Design
+# HanNOON Wiki
 
 * Key Feature
   * 3D model of Food

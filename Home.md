@@ -13,17 +13,17 @@
     This application shows the signature menu of each restaurant in a 3D model when you put several signs on the camera screen from a long distance.
 
 <img width="412" alt="그림1" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/edc5e096-a9b4-4c67-9185-d7c5efdbe56f">
-
+\
 * Implementation SDK
   * Metashape
   * Blender
   * Vuforia
-  * Unity
+  * Unity \
 * Requirement
   * Android Device
     * Minimum API Level: Over Android 8.0 'Oreo' (API level 26)
     * RAM: Recommended at least 3GB
-    * Storage: Recommended at least 1GB free storage
+    * Storage: Recommended at least 1GB free storage \
 * Demo \
 [Youtube Link](https://youtu.be/T9HdDWO9Pvk)
 

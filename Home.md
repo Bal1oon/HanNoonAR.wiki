@@ -4,6 +4,7 @@
   * 3D model of Food
   * AR Navigation
  
+
 * Description
   * If we go to the food alley, there are many restaurants in a line. We can’t figure out where and what kind of food is at a glance. Even if we come to the front of the restaurant, we can’t know representative menu or evaluation of the restaurant by looking at the exterior.
 

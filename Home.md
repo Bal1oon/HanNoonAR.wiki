@@ -6,12 +6,6 @@ In the past, in order to choose a restaurant in a food alley when many restauran
 But, if we use what we are trying to make, we can identify the restaurant’s representative menu and rating at a glance through the 3D model.
 And we can be guided in front of the restaurant by following the 3D model.
 
-## Diagram
-<img width="400" alt="스크린샷 2023-06-14 오후 11 57 16" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/017ce242-c346-44be-8239-58a13cad5908">
-
-## Pipeline of Implementation
-<img width="400" alt="스크린샷 2023-06-15 오전 12 15 46" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/0a53a4fa-7fd8-461c-b6ef-841681294edf">
-
 * Key Feature
   * 3D model of Food
   * AR Navigation
@@ -27,13 +21,17 @@ And we can be guided in front of the restaurant by following the 3D model.
 **Expected result** \
 <img width="412" alt="그림1" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/edc5e096-a9b4-4c67-9185-d7c5efdbe56f">
 
-* Implementation Tools
+## Implementation Tools
+
+<img width="400" alt="스크린샷 2023-06-14 오후 11 57 16" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/846c799a-507e-4c68-8bc6-e649c682b8a7">
+
   * Metashape
   * Blender
   * Vuforia 10.15.4
   * Unity 2021.3.9f1
 
-<img width="400" alt="스크린샷 2023-06-14 오후 11 57 16" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/846c799a-507e-4c68-8bc6-e649c682b8a7">
+## Pipeline of Implementation
+<img width="400" alt="스크린샷 2023-06-15 오전 12 15 46" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/0a53a4fa-7fd8-461c-b6ef-841681294edf">
 
 ## Installation
 **1. Download APK**
@@ -53,13 +51,14 @@ And we can be guided in front of the restaurant by following the 3D model.
     * Other Settings > Configuration > Scripting Backend > select IL2CPP
     * Other Settings > Configuration > Target Architectures > unselect ARMv7 and select ARM64
 * File > Build And Run
+<br>
 
-> Requirement<br>
-> - Android Device<br>
->     - Minimum API Level: Over Android 8.0 'Oreo' (API level 26)<br>
->     - RAM: Recommended at least 3GB<br>
->     - Storage: Recommended at least 1GB free storage
+**Requirement**<br>
+- Android Device<br>
+  - Minimum API Level: Over Android 8.0 'Oreo' (API level 26)<br>
+  - RAM: Recommended at least 3GB<br>
+  - Storage: Recommended at least 1GB free storage
 
-* Demo \
+### Demo
 [Youtube Link](https://youtu.be/T9HdDWO9Pvk)
 

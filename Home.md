@@ -25,4 +25,5 @@
     * RAM: Recommended at least 3GB
     * Storage: Recommended at least 1GB free storage
 * Demo
-(비디오 추가)
+
+

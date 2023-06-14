@@ -18,8 +18,8 @@
 * Implementation Tools
   * Metashape
   * Blender
-  * Vuforia
-  * Unity
+  * Vuforia 10.15.4
+  * Unity 2021.3.9f1
 
 <img width="400" alt="스크린샷 2023-06-14 오후 11 57 16" src="https://github.com/Bal1oon/HanNoonAR/assets/74820505/846c799a-507e-4c68-8bc6-e649c682b8a7">
 

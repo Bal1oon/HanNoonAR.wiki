@@ -24,5 +24,6 @@
     * Minimum API Level: Over Android 8.0 'Oreo' (API level 26)
     * RAM: Recommended at least 3GB
     * Storage: Recommended at least 1GB free storage
-* [Demo Video](https://youtu.be/T9HdDWO9Pvk)
+* Demo
+[Youtube Link](https://youtu.be/T9HdDWO9Pvk)
 

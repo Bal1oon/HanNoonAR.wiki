@@ -19,11 +19,13 @@
   * Blender
   * Vuforia
   * Unity
+
 * Requirement
   * Android Device
     * Minimum API Level: Over Android 8.0 'Oreo' (API level 26)
     * RAM: Recommended at least 3GB
     * Storage: Recommended at least 1GB free storage
+
 * Demo \
 [Youtube Link](https://youtu.be/T9HdDWO9Pvk)
 

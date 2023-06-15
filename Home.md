@@ -59,6 +59,5 @@ And we can be guided in front of the restaurant by following the 3D model.
   - RAM: Recommended at least 3GB<br>
   - Storage: Recommended at least 1GB free storage
 
-### Demo
-[Youtube Link](https://youtu.be/T9HdDWO9Pvk)
-
+### Demo and Presentation
+[Youtube Link](https://youtu.be/oOR2UfyAkB8)
